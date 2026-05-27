@@ -1,0 +1,7 @@
+{
+  "quotes": {
+    "url": "https://quotes.toscrape.com/",
+    "item": { "by": "class_name", "value": "quote" },
+    "next": { "by": "css_selector", "value": ".next a" }
+  }
+}
